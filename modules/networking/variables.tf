@@ -10,7 +10,7 @@ variable "vnet_name" {
 variable "address_space" {
   type = list(string)
 }
-variable "subnet" {
+variable "subnets" {
   type = map(object({
     name = string
     address_prefix = list(string)
