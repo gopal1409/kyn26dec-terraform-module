@@ -10,9 +10,6 @@ variable "vnet_name" {
 variable "address_space" {
   type = string
 }
-variable "address_space" {
-  type = list(string)
-}
 
 
 variable "tags" {
